@@ -24,7 +24,7 @@ static const wchar_t* kServerPath      = L"/api/license/check";
 static const wchar_t* kServerRenewPath = L"/api/license/renew";
 
 // ── Company ID (change per customer build) ────────────────────────────────────
-static const char* kCompanyId = "ROC";          //ROC 배포용
+static const char* kCompanyId = "TSMART";
 
 // ── Vendor secret key (DO NOT SHARE / DO NOT MODIFY) ─────────────────────────
 static const uint8_t kVendorSecret[] = {
